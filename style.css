@@ -1,0 +1,270 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    color:#333;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1400px;
+    margin:auto;
+    padding:0 20px;
+}
+
+/* TOP BAR */
+.top-bar{
+    background:#fff;
+    border-bottom:1px solid #eee;
+    font-size:13px;
+}
+
+.top-flex{
+    display:flex;
+    justify-content:space-between;
+    padding:10px 0;
+}
+
+.social-links a{
+    margin-left:10px;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:#003366;
+    
+}
+
+
+.nav-flex{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+    color:#ffcc00;
+}
+
+.logo span{
+    color:#fff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    font-size:14px;
+}
+
+nav a:hover {
+    color: #fbc02d;
+  }
+
+/* DROPDOWN MENU */
+nav ul li {
+    position: relative;
+}
+
+.dropdown i {
+    font-size: 11px;
+    margin-left: 5px;
+}
+
+.submenu {
+    position: absolute;
+    top: 35px;
+    left: 0;
+    width: 200px;
+    background: #0c213a;
+    list-style: none;
+    display: none;
+    padding: 20px 0;
+    border-radius: 3px;
+}
+
+.submenu li {
+    margin: 0;
+}
+
+.submenu li a {
+    display: block;
+    padding: 10px 20px;
+    color: #fff;
+    font-size: 13px;
+}
+
+.submenu li a:hover {
+    background: #035096;
+}
+
+/* SHOW DROPDOWN ON HOVER */
+.dropdown:hover .submenu {
+    display: block;
+}
+
+
+/* HERO */
+.hero{
+    background:url('https://img.freepik.com/free-photo/blurred-abstract-background-interior-view-looking-out-toward-empty-office-lobby-entrance-doors-glass-curtain-wall-with-frame_1339-6364.jpg') center/cover no-repeat;
+    height:650px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:relative;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(255,255,255,0.6);
+    padding: 70px 60px;
+    justify-content: space-between;
+}
+
+.hero-flex{
+    display:flex;
+    justify-content:space-between;
+    align-items:left;
+    position:relative;
+    z-index:2;
+    margin-left: 300px;
+    gap: 300px;
+}
+
+.hero-text{
+    padding-top: 60px;
+    max-width:520px;
+    width: 50%;
+}
+
+.hero-text h1{
+    font-size:48px;
+    color:#003366;
+    line-height:1.1;
+}
+
+.hero-text span{
+    color:#ffcc00;
+}
+
+.hero-text p{
+    margin:20px 0 35px;
+    color:#003366;
+}
+
+.hero-image img{
+    height:420px;
+    margin-bottom: 60px;
+}
+
+/* BUTTONS */
+.btn{
+    
+    padding:20px 25px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-right:10px;
+}
+
+.dark{
+    background:#0c213a;
+    color:#fff;
+}
+
+.blue{
+    background:#035096;
+    color:#fff;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+
+/* FEATURES */
+.features{
+    margin-top:-100px;
+    position:relative;
+    z-index:5;
+}
+
+.feature-wrapper{
+    display:flex;
+    gap:20px;
+    background:#fff;
+    padding:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.feature-card{
+    flex:1;
+    height:250px;
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+}
+
+.card1{
+    background-image:url('https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg');
+}
+
+.card2{
+    background-image:url('https://images.pexels.com/photos/3184419/pexels-photo-3184419.jpeg');
+}
+
+.card3{
+    background-image:url('https://images.pexels.com/photos/7693103/pexels-photo-7693103.jpeg');
+}
+
+.overlay{
+    background:rgba(12,33,58,0.85);
+    height:100%;
+    padding:40px 20px;
+}
+
+.overlay h3{
+    color:#ffcc00;
+    margin-bottom:10px;
+}
+
+/* ABOUT */
+.about{
+    background:#e9edf1;
+    padding:100px 0;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about-text h1{
+    color:#003366;
+    margin-bottom:20px;
+    font-size: 50px;
+}
+
+.about-image img{
+    width:100%;
+}
